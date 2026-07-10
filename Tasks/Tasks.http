@@ -1,0 +1,37 @@
+@Tasks_HostAddress = http://localhost:5213
+
+GET {{Tasks_HostAddress}}/api/tasks
+Accept: application/json
+
+###
+
+POST {{Tasks_HostAddress}}/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Buy groceries",
+  "description": "Milk, bread, and eggs",
+  "isCompleted": false
+}
+
+###
+
+GET {{Tasks_HostAddress}}/api/tasks/1
+Accept: application/json
+
+###
+
+PUT {{Tasks_HostAddress}}/api/tasks/1
+Content-Type: application/json
+
+{
+  "title": "Buy groceries",
+  "description": "Milk, bread, eggs, and coffee",
+  "isCompleted": true
+}
+
+###
+
+DELETE {{Tasks_HostAddress}}/api/tasks/1
+
+###
